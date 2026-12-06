@@ -98,7 +98,10 @@ The project uses 500 synthetic financial transaction records.
 - Revenue forecasting.
 - Business performance comparison.
 
-## Project Structure
+
+## 📁 Project Structure
+
+```text
 AI-Augmented-CFO-and-Investment-Intelligence-Dashboard/
 │
 ├── Data/
@@ -127,6 +130,8 @@ AI-Augmented-CFO-and-Investment-Intelligence-Dashboard/
 │
 ├── README.md
 └── .gitignore
+```
+
 
 ## Learning Outcomes
 
