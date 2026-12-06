@@ -99,28 +99,34 @@ The project uses 500 synthetic financial transaction records.
 - Business performance comparison.
 
 ## Project Structure
-
-```text
-AI-Augmented-CFO-Investment-Intelligence-Dashboard/
+AI-Augmented-CFO-and-Investment-Intelligence-Dashboard/
 │
 ├── Data/
-│   └── Financial_KPI_500_Transactions.xlsx
+│   └── Financial_KPI_500_Transactions.csv
 │
-├── Tableau Workbook/
+├── Tableau workbook/
 │   └── Financial_KPI_Monitoring_Investment_Insights.twbx
 │
 ├── Images/
-│   ├── 01_Financial_Performance_Overview.png
-│   ├── 02_Investment_Insights.png
-│   ├── 03_Financial_Analysis_What_If.png
+│   ├── Financial_Performance_Overview.png
+│   ├── Investment_Insights.png
+│   ├── Financial_Analysis_What_If.png
+│   │
 │   └── Worksheets/
+│       ├── Cash Flow  Analysis.png
+│       ├── Expense Analysis by Category.png
+│       ├── Investment vs Return.png
+│       ├── Monthly Revenue Forecast.png
+│       ├── ROI by Region.png
+│       └── Revenue & Profit Trend.png
 │
 ├── Outputs/
+│   ├── Financial_Performance_Overview.png
+│   ├── Investment_Insights.png
+│   └── Financial_Analysis_What_If.png
 │
-├── Documentation/
-│
-└── README.md
-```
+├── README.md
+└── .gitignore
 
 ## Learning Outcomes
 
