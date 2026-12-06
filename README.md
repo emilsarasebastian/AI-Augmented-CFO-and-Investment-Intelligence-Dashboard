@@ -14,14 +14,14 @@ Using 500 synthetic financial transactions, the project transforms financial dat
 - Track ROI and investment KPIs.
 - Compare investment amounts and returns.
 - Analyse financial performance across business units and regions.
-- Examine expense distribution and financial variances.
+- Examine expense distribution.
 - Forecast future revenue trends.
 - Support financial performance management and reporting.
 
 ## Tools & Technologies
 
 - Tableau Desktop – Interactive dashboards and financial visualization.
-- Microsoft Excel – Dataset storage and preparation.
+- Microsoft Excel – Dataset preparation and spreadsheet analysis.
 - Python – Synthetic dataset generation.
 - GitHub – Project documentation and version control.
 
@@ -75,6 +75,58 @@ The project uses 500 synthetic financial transaction records.
 - Business Unit Filter
 - Region Filter
 
+---
+
+## Dashboard Previews
+
+### 1. Financial Performance Overview
+
+Provides an overview of revenue, profit, profitability, and financial performance across business units and regions.
+
+![Financial Performance Overview](Images/Financial_Performance_Overview.png)
+
+### 2. Investment Insights & Performance Analysis
+
+Visualizes investment amounts, returns, ROI performance, and comparisons across regions and products.
+
+![Investment Insights](Images/Investment_Insights.png)
+
+### 3. Financial Analysis & What-If
+
+Presents expense distribution, cash flow analysis, and monthly revenue forecasting.
+
+![Financial Analysis & What-If](Images/Financial_Analysis_What_If.png)
+
+---
+
+## Worksheet Previews
+
+### Revenue & Profit Trend
+
+![Revenue and Profit Trend](Images/Worksheets/Revenue%20%26%20Profit%20Trend.png)
+
+### Expense Analysis by Category
+
+![Expense Analysis by Category](Images/Worksheets/Expense%20Analysis%20by%20Category.png)
+
+### Investment vs Return
+
+![Investment vs Return](Images/Worksheets/Investment%20vs%20Return.png)
+
+### Monthly Revenue Forecast
+
+![Monthly Revenue Forecast](Images/Worksheets/Monthly%20Revenue%20Forecast.png)
+
+### ROI by Region
+
+![ROI by Region](Images/Worksheets/ROI%20by%20Region.png)
+
+### Cash Flow Analysis
+
+![Cash Flow Analysis](Images/Worksheets/Cash%20Flow%20%20Analysis.png)
+
+---
+
 ## Key Financial Analysis Areas
 
 - Revenue and Profitability Analysis
@@ -98,8 +150,7 @@ The project uses 500 synthetic financial transaction records.
 - Revenue forecasting.
 - Business performance comparison.
 
-
-## 📁 Project Structure
+## Project Structure
 
 ```text
 AI-Augmented-CFO-and-Investment-Intelligence-Dashboard/
@@ -132,7 +183,6 @@ AI-Augmented-CFO-and-Investment-Intelligence-Dashboard/
 └── .gitignore
 ```
 
-
 ## Learning Outcomes
 
 - Financial data analysis and interpretation.
@@ -153,4 +203,4 @@ It provided practical experience in combining financial concepts with interactiv
 
 **Project Category:** Financial Analytics | Investment Intelligence | Business Intelligence
 
-**Technology:** Tableau Desktop | Excel | Python
+**Technology:** Tableau Desktop | Excel | Python | GitHub
